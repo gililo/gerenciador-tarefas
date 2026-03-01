@@ -1,70 +1,79 @@
-# Getting Started with Create React App
+# ✏️ Gerenciador de Tarefas
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Gerenciador de tarefas com React e Firebase, com filtros, data de vencimento e sincronização em tempo real com o Firestore.
 
-## Available Scripts
+🔗 **[Ver demo ao vivo](https://gerenciador-tarefas-black-and-yellow.vercel.app)**
 
-In the project directory, you can run:
+## 📸 Preview
 
-### `npm start`
+![alt text](image.png)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Funcionalidades
 
-### `npm test`
+- Adicionar tarefas com data de vencimento
+- Marcar tarefas como concluídas
+- Deletar tarefas
+- Filtros: todas, pendentes e concluídas
+- Alerta visual para tarefas vencidas
+- Sincronização em tempo real com o Firestore
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Tecnologias
 
-### `npm run build`
+- [React](https://reactjs.org/)
+- [Firebase Firestore](https://firebase.google.com/products/firestore) — banco de dados em tempo real
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📁 Estrutura do projeto
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+src/
+├── components/
+│   └── Tasks.jsx       # Componente principal
+├── services/
+│   ├── firebase.js     # Configuração do Firebase
+│   └── tarefas.js      # Operações CRUD no Firestore
+├── styles/
+│   └── Tasks.css       # Estilos
+└── App.js
+```
 
-### `npm run eject`
+## 🚀 Como rodar localmente
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+# Clone o repositório
+git clone https://github.com/gililo/gerenciador-tarefas.git
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Entre na pasta
+cd gerenciador-tarefas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Instale as dependências
+npm install
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Crie um arquivo `.env.local` na raiz do projeto com as credenciais do Firebase:
 
-## Learn More
+```
+REACT_APP_FIREBASE_API_KEY=seu_valor
+REACT_APP_FIREBASE_AUTH_DOMAIN=seu_valor
+REACT_APP_FIREBASE_PROJECT_ID=seu_valor
+REACT_APP_FIREBASE_STORAGE_BUCKET=seu_valor
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=seu_valor
+REACT_APP_FIREBASE_APP_ID=seu_valor
+REACT_APP_FIREBASE_MEASUREMENT_ID=seu_valor
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Crie seu projeto gratuito em [firebase.google.com](https://firebase.google.com).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+# Rode o projeto
+npm start
+```
 
-### Code Splitting
+O app abrirá em `http://localhost:3000`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 👤 Autor
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Feito por [gililo](https://github.com/gililo)
